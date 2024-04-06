@@ -68,4 +68,4 @@ O aplicativo oferece suporte a tradução para os idiomas Português, Inglês e 
 
 //
 
-O projeto possui integração com o banco de dados através de requisições fetch, permitindo a comunicação entre a aplicação e o servidor para armazenamento e recuperação de dados de forma dinâmica.
+O projeto também conta com integração com o banco de dados através de requisições fetch, permitindo a comunicação entre a aplicação e o servidor para armazenamento e recuperação de dados de forma dinâmica.
