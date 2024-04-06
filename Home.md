@@ -1,4 +1,4 @@
-# Wiki do Projeto IBS Sistemas Web
+# Projeto IBS Sistemas Web
 
 Bem-vindo à "wiki" do projeto IBS Sistemas Web! Esta página serve como um guia completo para entender as diferentes telas, funcionalidades e aspectos técnicos do nosso aplicativo web.
 
