@@ -1,6 +1,4 @@
-# IBS Sistemas Web
-
-Bem-vindo à "wiki" do projeto IBS Sistemas! Aqui você encontrará informações sobre as diferentes telas e funcionalidades da nossa página web.
+# Aqui você encontrará informações sobre as diferentes telas e funcionalidades da nossa página web.
 
 ## Tela de Registro ✍️
 
