@@ -67,3 +67,5 @@ O aplicativo oferece suporte a tradução para os idiomas Português, Inglês e 
 ![LANGUAGES](https://github.com/nosycolg/ibs-sistemas-web/assets/99344786/0a07728b-23fa-417d-9875-714c6b161f9d)
 
 O projeto também conta com integração com o banco de dados através de requisições fetch, permitindo a comunicação entre a aplicação e o servidor para armazenamento e recuperação de dados de forma dinâmica.
+
+https://github.com/nosycolg/ibs-sistemas-core
