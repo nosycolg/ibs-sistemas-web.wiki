@@ -36,6 +36,26 @@ Quando for o dia de aniversário de uma pessoa registrada com sucesso, uma anima
 
 ![HAPPY_BIRTHDAY](https://github.com/nosycolg/ibs-sistemas-web/assets/99344786/dc7e185a-abb3-4ab0-90a6-3f2a82d4cdfb)
 
+## Tela de Registro de Endereço 📝
+
+Nesta tela, os usuários podem registrar novos endereços na pessoa, fornecendo informações como CEP, rua, número, bairro, cidade, estado e país. Lembrando que ao preencher o campo CEP as outras informações são preenchidas automaticamente!
+
+![CREATE_ADDRESS](https://github.com/nosycolg/ibs-sistemas-web/assets/99344786/bf90fe90-e1e3-4e72-b87a-e1c92b8355d0)
+
+## Tela de Edição de Pessoa ✏️
+
+Nesta tela, os usuários podem editar as informações de uma pessoa cadastrada no sistema, como nome, sexo, data de aniversário e estado civil.
+
+![EDIT_PERSON](https://github.com/nosycolg/ibs-sistemas-web/assets/99344786/f168cfff-832a-4283-915d-c19b9011cfc8)
+
+## Tela de Edição de Endereço ✏️
+
+Aqui, os usuários podem editar as informações de um endereço cadastrado para uma pessoa, como CEP, rua, número, bairro, cidade, estado e país. Assim como na tela de registro de endereço, o preenchimento do campo CEP automaticamente preencherá as outras informações.
+
+![EDIT_ADDRESS](https://github.com/nosycolg/ibs-sistemas-web/assets/99344786/f30a7d53-5ba7-4544-b92e-adf964ba2e92)
+
+Essas telas de edição permitem que os usuários atualizem as informações existentes conforme necessário, proporcionando uma experiência mais flexível e personalizada no sistema.
+
 ## Tela de Deletar Pessoas ❌
 
 Aqui os usuários podem excluir pessoas do sistema.
