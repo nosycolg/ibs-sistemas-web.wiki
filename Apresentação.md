@@ -26,9 +26,9 @@ Aqui, os usuários podem visualizar uma lista de todos os endereços cadastrados
 
 ## Tela de Registro de Pessoas 📝
 
-Nesta tela, os usuários podem registrar novas pessoas no sistema, fornecendo informações como nome, idade, etc.
+Nesta tela, os usuários podem registrar novas pessoas no sistema, fornecendo informações como nome, sexo, data de aniversário e estado cívil.
 
-![CREATE_PERSON](https://github.com/nosycolg/ibs-sistemas-web/assets/99344786/20716c8f-bc10-46d3-a953-ac6cafef1b61)
+![CREATE_PERSON](https://github.com/nosycolg/ibs-sistemas-web/assets/99344786/a0987b18-09de-4b6d-9a8e-505d59d0c619)
 
 ## Confetti ao Registrar uma Pessoa 🎉
 
@@ -46,24 +46,24 @@ Aqui os usuários podem excluir pessoas do sistema.
 
 Nesta tela, os usuários podem excluir endereços do sistema.
 
-//
+![DELETEADDRESS](https://github.com/nosycolg/ibs-sistemas-web/assets/99344786/8e9c6da1-a322-45de-8b56-b99ff8f40cb0)
 
 ## Pesquisa por Categoria 🔍
 
 Os usuários podem pesquisar pessoas ou endereços por categoria, facilitando a busca por informações específicas.
 
-//
+![SEARCH](https://github.com/nosycolg/ibs-sistemas-web/assets/99344786/a38f9c93-bdf1-4e46-9829-6f9de87689e1)
 
 ## Paginação 📄
 
 A paginação permite que os usuários naveguem por grandes conjuntos de dados divididos em várias páginas.
 
-//
+![PAGES](https://github.com/nosycolg/ibs-sistemas-web/assets/99344786/55c28c47-5eeb-44ad-8e2b-b6c1cdff0bf9)
 
 ## Tradução em Português, Inglês e Espanhol 🌐
 
 O aplicativo oferece suporte a tradução para os idiomas Português, Inglês e Espanhol, permitindo que os usuários escolham o idioma de sua preferência.
 
-//
+![LANGUAGES](https://github.com/nosycolg/ibs-sistemas-web/assets/99344786/0a07728b-23fa-417d-9875-714c6b161f9d)
 
 O projeto também conta com integração com o banco de dados através de requisições fetch, permitindo a comunicação entre a aplicação e o servidor para armazenamento e recuperação de dados de forma dinâmica.
