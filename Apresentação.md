@@ -8,7 +8,7 @@ Esta tela permite que os usuários se registrem na plataforma, fornecendo inform
 
 ## Tela de Login 🔒
 
-A tela de login é onde os usuários podem acessar a plataforma digitando seu e-mail e senha previamente cadastrados.
+A tela de login é onde os usuários podem acessar a plataforma digitando seu nome de usuário e senha previamente cadastrados.
 
 ![LOGIN](https://github.com/nosycolg/ibs-sistemas-web/assets/99344786/621472f9-a172-483e-b742-f482d14ef8dc)
 
@@ -20,7 +20,7 @@ Nesta tela, os usuários podem visualizar uma lista de todas as pessoas cadastra
 
 ## Tela de Listagem de Endereços 🏠
 
-Aqui, os usuários podem visualizar uma lista de todos os endereços cadastrados no sistema.
+Aqui, os usuários podem visualizar uma lista de todos os endereços cadastrados na pessoa.
 
 ![Captura de tela de 2024-04-08 04-00-15](https://github.com/nosycolg/ibs-sistemas-web/assets/99344786/8d194296-b1c8-4171-b542-bcabcc5947da)
 
@@ -44,7 +44,7 @@ Aqui os usuários podem excluir pessoas do sistema.
 
 ## Tela de Deletar Endereços ❌
 
-Nesta tela, os usuários podem excluir endereços do sistema.
+Nesta tela, os usuários podem excluir endereços da pessoa.
 
 ![DELETEADDRESS](https://github.com/nosycolg/ibs-sistemas-web/assets/99344786/8e9c6da1-a322-45de-8b56-b99ff8f40cb0)
 
@@ -62,7 +62,7 @@ A paginação permite que os usuários naveguem por grandes conjuntos de dado
 
 ## Tradução em Português, Inglês e Espanhol 🌐
 
-O aplicativo oferece suporte a tradução para os idiomas Português, Inglês e Espanhol, permitindo que os usuários escolham o idioma de sua preferência.
+O site oferece suporte a tradução para os idiomas Português, Inglês e Espanhol, permitindo que os usuários escolham o idioma de sua preferência.
 
 ![LANGUAGES](https://github.com/nosycolg/ibs-sistemas-web/assets/99344786/0a07728b-23fa-417d-9875-714c6b161f9d)
 
